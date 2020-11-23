@@ -10,6 +10,6 @@ Those mean only static site hosting and a database cannot serve this project's o
 ## Overview
 
 <p align="center">
-  <img src="https://res.cloudinary.com/kandasangrat6/image/upload/v1606103214/music-i-love_dfds7v.png" alt="architecture"/>
+  <img src="https://raw.githubusercontent.com/kandasangrat6/img/main/music-i-love/music-i-love.png" alt="architecture"/>
 </p>
 
